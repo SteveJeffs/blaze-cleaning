@@ -104,7 +104,7 @@ a:hover {
 }
 
 .logo span {
-    font-family: 'Bricolage Grotsesque', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
     font-weight: 800;
     font-size: 22px;
     letter-spacing: -0.02em;
@@ -124,7 +124,7 @@ a:hover {
 .main-nav a {
     color: var(--navy);
     text-decoration: none;
-    padding: 10 px, 16px;
+    padding: 10px, 16px;
     border-radius: 999px;
 }
 
@@ -149,6 +149,45 @@ a:hover {
     color: #FFFFFF;
 }
 
+.burger {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--pale);
+    color: var(--navy);
+    cursor: pointer;
+}
+
+.mobile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px 20px 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.mobile-nav[hidden] {
+    display: none;
+}
+
+.mobile-nav a {
+    padding: 14px 16px;
+    background: var(--pale);
+    border-radius: 14px;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.mobile-nav a[aria-current="page"] {
+    background: var(--navy);
+    color: #FFFFFF;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -161,5 +200,14 @@ a:hover {
 @media (max-width: 880px) {
     .container {
         padding: 0 20px;
+    }
+
+    .main-nav,
+    .header-cta {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
     }
 }
