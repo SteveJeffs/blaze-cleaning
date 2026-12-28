@@ -57,6 +57,98 @@ a:hover {
     white-space: nowrap;
 }
 
+.rating-strip {
+    background: var(--navy);
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.rating-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.stars {
+    color: var(--star);
+    letter-spacing: 2px;
+}
+
+.site-header {
+    background: #FFFFFF;
+    position: relative;
+    z-index: 4;
+    box-shadow: 0 1px 0 var(--line);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--navy);
+}
+
+.logo span {
+    font-family: 'Bricolage Grotsesque', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px;
+    background: var(--pale);
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.main-nav a {
+    color: var(--navy);
+    text-decoration: none;
+    padding: 10 px, 16px;
+    border-radius: 999px;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    background: #FFFFFF;
+    color: var(--navy);
+    box-shadow: 0 4px 12px rgba(16, 33, 79, 0.12);
+}
+
+.header-cta {
+    background: var(--green);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 13px 20px;
+    border-radius: 999px;
+}
+
+.header-cta:hover {
+    background: #246A1F;
+    color: #FFFFFF;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
