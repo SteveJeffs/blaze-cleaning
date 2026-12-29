@@ -347,6 +347,84 @@ a:hover {
     color: var(--muted);
 }
 
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 22px;
+    border: 0;
+    border-radius: 14px;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-green {
+    background: var(--green);
+    color: #FFFFFF;
+}
+
+.btn-green:hover {
+    background: #246A1F;
+    color: #FFFFFF;
+}
+
+.btn-light {
+    background: var(--pale);
+    color: var(--navy);
+}
+
+.btn-light:hover {
+    background: #E2EAF7;
+    color: var(--navy);
+}
+
+.clean {
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+
+.section-title {
+    margin: 0 0 10px;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.section-sub {
+    margin: 0 0 36px;
+    font-size: 18px;
+    color: var(--muted);
+}
+
+.clean-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.scene {
+    grid-column: span 8;
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+    background: #DCEBFB;
+    box-shadow: 0 2px 6px rgba(16, 33, 79, 0.08), 0 40px 80px -30px rgba(16, 33, 79, 0.45);
+}
+
+.scene img {
+    width: 100%;
+    height: auto;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -403,5 +481,18 @@ a:hover {
     .badge-count {
         font-size: 9px;
         line-height: 1.1;
+    }
+
+    .intro-inner {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .intro h1,
+    .intro-side {
+        grid-column: 1 / -1;
+    }
+
+    .intro h1 {
+        font-size: 38px;
     }
 }

@@ -58,20 +58,21 @@
             <div class="container hero-wrap">
                 <section class="hero" id="hero" aria-label="Before and after photo of a carpet clean">
                     <img class="hero-img" src="images/carpet-after.jpg" alt="Carpet after cleaning" draggable="false">
-                    <img class="hero-img hero-before" id="hero-before" src="images/carpet-before.jpg" alt="Stained carpet before cleaning" draggable="false">
+                    <img class="hero-img hero-before" id="hero-before" src="images/carpet-before.jpg"
+                        alt="Stained carpet before cleaning" draggable="false">
                     <div class="hero-divider" id="hero-divider" aria-hidden="true">
-                        <span class="hero-hidden"></span>
+                        <span class="hero-handle"></span>
                     </div>
 
                     <span class="ba-word ba-before" id="word-before" aria-hidden="true">Before</span>
                     <span class="ba-word ba-after" id="word-after" aria-hidden="true">After</span>
-                    <a class="badge" href="reviews" aria-label="Rated 5.0 from 50 Google reviews">
+                    <a class="badge" href="#reviews" aria-label="Rated 5.0 from 50 Google reviews">
                         <span class="badge-score">5.0</span>
                         <span class="badge-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
                         <span class="badge-count">50 Google reviews</span>
                     </a>
                     <label class="sr-only" for="hero-range">Compare before and after</label>
-                    <input class="sr-only" type="range" id="hero-ranges" min="0" max="100" value="50">
+                    <input class="sr-only" type="range" id="hero-range" min="0" max="100" value="50">
 
                 </section>
             </div>
@@ -81,11 +82,45 @@
             <div class="container intro-inner">
                 <h1>Carpet, upholstery and gutter cleaning across London and the South East.</h1>
                 <div class="intro-side">
-                    <p>Drag the line on the photo above to see a real job. All our products are pet and child safe, and early mornings, late nights and weekends are available.</p>
+                    <p>Drag the line on the photo above to see a real job. All our products are pet and child safe, and
+                        early mornings, late nights and weekends are available.</p>
                     <div class="btn-row">
                         <a class="btn btn-green" href="https://wa.me/447723604169">Send a photo for a price</a>
                         <a class="btn btn-light" href="tel:07723604169">Call 07723 604169</a>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="clean">
+            <div class="container">
+                <h2 class="section-title">What needs a clean?</h2>
+                <p class="section-sub">Tap anything in the house. Minimum call-out £75.</p>
+                <div class="clean-grid">
+                    <div class="scene">
+                        <img src="images/house.svg" alt="" width="800" height="500">
+                        <button class="hotspot hs-gutter" type="button" data-k="gutter" aria-label="Gutters"
+                            aria-pressed="false"></button>
+                        <button class="hotspot hs-curtain" type="button" data-k="curtain" aria-label="Curtains"
+                            aria-pressed="false"></button>
+                        <button class="hotspot hs-sofa" type="button" data-k="sofa" aria-label="Sofas"
+                            aria-pressed="true"></button>
+                        <button class="hotspot hs-chair" type="button" data-k="chair" aria-label="Armchairs"
+                            aria-pressed="false"></button>
+                        <button class="hotspot hs-rug" type="button" data-k="rug" aria-label="Rugs"
+                            aria-pressed="false"></button>
+                        <button class="hotspot hs-carpet" type="button" data-k="carpet" aria-label="Carpets"
+                            aria-pressed="false"></button>
+                    </div>
+
+                    <div class="info" aria-live="polite">
+                        <span class="info-name" id="info-name">Sofas</span>
+                        <p class="info-text" id="info-text">Two seaters, three seaters and corner sofas, deep cleaned
+                            where they sit.</p>
+                        <span class="info-price" id="info-price">From £65</span>
+                        <a class="info-link" id="info-link" href="upholstery.html">See sofas and upholstery</a>
+                    </div>
+
                 </div>
             </div>
         </section>
