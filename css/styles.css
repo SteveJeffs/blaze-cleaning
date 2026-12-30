@@ -519,6 +519,110 @@ a:hover {
     color: var(--navy);
 }
 
+.services {
+    padding: 60px 0 90px;
+}
+
+.services-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.services-title {
+    margin: 0;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    letter-spacing: -0.02em;
+}
+
+.rail-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.rail-btn {
+    width: 50px;
+    height: 50px;
+    border: 0;
+    border-radius: 14px;
+    background: #FFFFFF;
+    color: var(--navy);
+    font-size: 20px;
+    box-shadow: 0 8px 20px rgba(16, 33, 79, 0.15);
+    cursor: pointer;
+}
+
+.rail-btn-dark {
+    background: var(--navy);
+    color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(16, 33, 79, 0.25);
+}
+
+.rail {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: max(28px, calc((100% - 1240px) / 2));
+    padding: 30px 28px 40px max(28px, calc((100% - 1240px) / 2));
+    scrollbar-width: none;
+}
+
+.rail::-webkit-scrollbar {
+    display: none;
+}
+
+.service-card {
+    flex: 0 0 420px;
+    scroll-snap-align: start;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px;
+    border-radius: 22px;
+    background: #FFFFFF;
+    color: var(--navy);
+    text-decoration: none;
+    box-shadow: 0 18px 40px -20px rgba(16, 33, 79, 0.4);
+}
+
+.service-card:hover {
+    color: var(--navy);
+}
+
+.service-card.is-on {
+    box-shadow: 0 0 0 3px var(--green), 0 24px 50px -20px rgba(16, 33, 79, 0.55);
+}
+
+.service-card img {
+    flex: 0 0 140px;
+    width: 140px;
+    height: 140px;
+    border-radius: 16px;
+    background: #D3E2F6;
+    object-fit: cover;
+}
+
+.service-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.service-name {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -0.02em;
+}
+
+.service-price {
+    color: var(--muted);
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -627,5 +731,35 @@ a:hover {
         padding: 10px 14px;
         border-radius: 12px;
         font-size: 14px;
+    }
+
+    .rail {
+        gap: 14px;
+        padding: 24px 20px 32px;
+        scroll-padding-left: 20px;
+    }
+
+    .service-card {
+        flex: 0 0 calc(100% - 40px);
+        max-width: 340px;
+        gap: 14px;
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .service-card img {
+        flex: 0 0 96px;
+        width: 96px;
+        height: 96px;
+        border-radius: 12px;
+    }
+
+    .service-name {
+        font-size: 20px;
+        line-height: 1.1;
+    }
+
+    .service-price {
+        font-size: 15px;
     }
 }
